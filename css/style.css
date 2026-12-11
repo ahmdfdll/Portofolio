@@ -30,7 +30,6 @@ body {
   font-size: 16px;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
   overflow-x: clip;
 }
 
@@ -101,7 +100,6 @@ img {
   border-bottom: 1px solid var(--border);
 }
 
-/* Backdrop on ::before so fixed mobile drawer is not trapped inside header */
 .site-header::before {
   content: "";
   position: absolute;
@@ -157,6 +155,7 @@ img {
 .menu-toggle {
   display: none;
 }
+
 
 .hero {
   display: grid;
@@ -291,6 +290,7 @@ img {
   aspect-ratio: 4 / 5;
   width: 100%;
   position: relative;
+  overflow: hidden;
   -webkit-mask-image: url(#eroded-mask);
   mask-image: url(#eroded-mask);
   -webkit-mask-size: 100% 100%;
@@ -302,7 +302,6 @@ img {
 .photo-placeholder {
   width: 100%;
   height: 100%;
-  background: var(--surface);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -338,9 +337,10 @@ img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 50% 14%;
-  transform: scale(1.42);
+  object-position: 48% 15%;
+  transform: scale(1.22);
 }
+
 
 .section-display {
   margin: 0;
@@ -372,6 +372,7 @@ img {
   font-size: 15px;
   line-height: 1.7;
 }
+
 
 .about {
   border-top: 1px solid var(--border);
@@ -633,6 +634,7 @@ img {
   border-bottom-color: var(--accent);
 }
 
+
 .contact {
   background: var(--surface);
   border-top: 1px solid var(--border);
@@ -733,6 +735,7 @@ a.social-row:hover .social-name {
   flex-shrink: 0;
 }
 
+
 .footer {
   min-height: 88px;
   padding-block: 24px;
@@ -771,6 +774,7 @@ a.social-row:hover .social-name {
 .back-top:hover {
   color: var(--accent);
 }
+
 
 @media (max-width: 960px) {
   :root {
@@ -836,10 +840,6 @@ a.social-row:hover .social-name {
     min-height: 68px;
   }
 
-  html.menu-open body.menu-open {
-    padding-top: 69px;
-  }
-
   html.menu-open .site-header {
     position: fixed;
     top: 0;
@@ -888,7 +888,7 @@ a.social-row:hover .social-name {
     left: 0;
     right: 0;
     bottom: 0;
-    z-index: 55;
+    z-index: 60;
     display: flex;
     flex-direction: column;
     align-items: stretch;
@@ -970,6 +970,7 @@ a.social-row:hover .social-name {
     padding-block: 24px;
   }
 }
+
 
 @media (max-width: 360px) {
   :root {

@@ -52,7 +52,6 @@ const CONFIG = {
     },
   ],
 
-  // PROJECTS
   projects: [
     {
       number: "01",
