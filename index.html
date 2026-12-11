@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Personal portfolio Ahmad Fadil Mubarrok — Software Engineering Student, Frontend Development & UI Design.">
+  <title>Ahmad Fadil Mubarrok — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Padill, back to home">print(<span>"padill"</span>)</a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">
+        <span></span>
+        <span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" id="home">
+      <div class="hero-copy">
+        <p class="hero-kicker mono">HELLO, I'M</p>
+        <h1 class="hero-title">AHMAD<br><span>FADIL</span><br>MUBARROK.</h1>
+        <div class="hero-bottom">
+          <p class="hero-description">A 16-year-old Software Engineering Student from East Java, Indonesia</p>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="photo-frame">
+          <div class="photo-placeholder">
+            <span class="placeholder-monogram" aria-hidden="true">ikikuduneenekpoto</span>
+            <p class="placeholder-label mono">FOTO PROFIL BELUM TERSEDIA</p>
+            <span class="placeholder-path mono">assets/poto guwa.jpeg</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section-pad" id="about">
+      <div class="shell">
+        <div class="about-layout">
+          <div class="about-header">
+            <h2 class="section-display">A LITTLE<br><em>ABOUT ME.</em></h2>
+          </div>
+          <div class="about-content">
+            <p>Perkenalkan, saya Ahmad Fadil Mubarrok, siswa kelas XI jurusan Rekayasa Perangkat Lunak di SMKN 1 Jenangan. Saya memiliki ketertarikan pada dunia pemrograman, khususnya frontend development dan UI design.</p>
+            <p>Saya senang mempelajari teknologi baru, mengembangkan website, serta mencoba berbagai hal melalui proyek pribadi maupun pembelajaran di sekolah. Di luar kegiatan belajar, saya juga memiliki beberapa hobi, seperti menonton film, mendengarkan musik, dan bermain game.</p>
+            <dl class="about-foot">
+              <div>
+                <dt class="mono">SCHOOL</dt>
+                <dd>SMKN 1 Jenangan</dd>
+              </div>
+              <div>
+                <dt class="mono">MAJOR</dt>
+                <dd>Kelas XI Jurusan Rekayasa Perangkat Lunak (RPL)</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section-pad" id="skills">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 class="section-display">TECHNOLOGIES I USE &<br><em>CURRENTLY LEARNING.</em></h2>
+        </div>
+        <div class="skill-list" id="skill-list"></div>
+      </div>
+    </section>
+
+    <section class="projects section-pad" id="projects">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 class="section-display">MY<br><em>PROJECT.</em></h2>
+          <p class="section-aside">A selection of experiments, school assignments, and personal projects. More work will be added as I keep building.</p>
+        </div>
+        <div class="project-list" id="project-list"></div>
+      </div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="shell">
+        <div class="contact-main">
+          <p class="contact-kicker mono">HAVE A PROJECT IN MIND OR JUST WANT TO CONNECT?</p>
+          <h2 class="contact-display">LET’S<br><em>CONNECT.</em></h2>
+          <div class="contact-bottom">
+            <p>I’m always open to learning and connecting with people who enjoy building things.</p>
+            <div class="social-list" id="social-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <!-- <p class="footer-name">Ahmad Fadil Mubarrok</p> -->
+    <p class="footer-copyright">&copy; 2026 Ahmad Fadil Mubarrok. All rights reserved.</p>
+  </footer>
+
+  <svg width="0" height="0" aria-hidden="true" style="position: absolute;">
+    <defs>
+      <filter id="erode-edge" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence type="fractalNoise" baseFrequency="28" numOctaves="4" seed="5" result="noise" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="0.045" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+      <mask id="eroded-mask" maskContentUnits="objectBoundingBox">
+        <rect x="0.03" y="0.03" width="0.94" height="0.94" fill="white" filter="url(#erode-edge)" />
+      </mask>
+    </defs>
+  </svg>
+</body>
+</html>
