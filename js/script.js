@@ -1,8 +1,6 @@
 const CONFIG = {
-  // FOTO PROFIL
   profileImage: "assets/potokuw.jpeg",
 
-  // TECHNICAL SKILLS
   skills: [
     {
       category: "FRONTEND",
@@ -82,7 +80,14 @@ const CONFIG = {
       name: "Website Peminjaman Barang",
       description:
         "Website ujian berbasis web yang dikembangkan dengan memisahkan bagian frontend dan backend. Project ini dibuat sebagai latihan pengembangan aplikasi web, dengan penerapan pengelolaan data dan integrasi antara tampilan website dengan sistem backend.",
-      technologies: ["HTML", "Tailwind CSS", "NodeJS", "ExpressJS", "JavaScript", "PostgreSQL"],
+      technologies: [
+        "HTML",
+        "Tailwind CSS",
+        "NodeJS",
+        "ExpressJS",
+        "JavaScript",
+        "PostgreSQL",
+      ],
       image: "assets/P3.jpeg",
       github: "https://github.com/ahmdfdll/UJIAN_FADIL_XI-RPL-A.git",
     },
@@ -296,11 +301,15 @@ function applyProfileImage() {
   const frame = document.querySelector(".photo-frame");
   if (!frame || !CONFIG.profileImage) return;
 
+  const placeholder = frame.querySelector(".photo-placeholder");
   const image = document.createElement("img");
   image.src = CONFIG.profileImage;
   image.alt = "Foto profil Ahmad Fadil Mubarrok";
   image.loading = "eager";
 
+  image.addEventListener("load", () => {
+    if (placeholder) placeholder.remove();
+  });
   image.addEventListener("error", () => image.remove());
   frame.appendChild(image);
 }
@@ -369,15 +378,8 @@ function setupNavigation() {
   sections.forEach((section) => sectionObserver.observe(section));
 }
 
-// MENJALANKAN FUNGSI
 renderSkills();
 renderProjects();
 renderSocials();
 applyProfileImage();
 setupNavigation();
-
-const yearEl = document.querySelector("#year");
-
-if (yearEl) {
-  yearEl.textContent = String(new Date().getFullYear());
-}
